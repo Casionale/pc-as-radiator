@@ -288,7 +288,7 @@ py -3 -m unittest discover -s tests -v
 * Встроенный мост к LibreHardwareMonitor (без отдельного окна).
 * Управление кулерами Acer через `AcerGamingFunction`.
 * Нагрев GPU через OpenCL с выбором дискретной карты.
-* Честный `Запуск.bat` с поиском Python и запросом прав.
+* Честный лаунчер `run.bat` + русский ярлык `Запуск.bat` с поиском Python.
 * 11 unit-тестов.
 
 **2026-12-01**
