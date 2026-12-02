@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+
+# Runtime files (live in %APPDATA%\PC as Radiator, but just in case)
+*.log
+bridge_status.json
+bridge_cmd.json
+power_plan_backup.json
+
+# LibreHardwareMonitor GUI leaves machine-specific settings
+vendor/LibreHardwareMonitor/LibreHardwareMonitor.config
+vendor/LibreHardwareMonitor/*.pdb
+
+# IDE / OS junk
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store

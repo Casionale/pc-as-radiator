@@ -1,0 +1,9 @@
+# НЕТ ОБЯЗАТЕЛЬНЫХ ЗАВИСИМОСТЕЙ.
+# GUI (tkinter), HTTP (urllib), работа с процессами и SSE2-нагрев (ctypes)
+# входят в стандартную поставку Python на Windows.
+
+# Необязательно — только если хотите греть видеокарту через OpenCL:
+# pip install pyopencl
+
+# Необязательно — CUDA-нагрев, если у вас уже стоит PyTorch:
+# pip install torch
